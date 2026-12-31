@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+nlp_teaching_demo_*.csv
+nlp_teaching_demo_*.txt
+.venv/
